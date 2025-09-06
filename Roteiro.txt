@@ -1,0 +1,46 @@
+Aplicação web (frontend): 
+	- Nome do recurso no visual studio para criar o projeto: Aplicativo Web do ASP NET Core (model-view-controller)
+APIs: Api web para aspnet core
+	- Instalações:
+                - Swashbuckle.AspNet (Swagger)
+		- Swashbuckle.AspNetCore.SwaggerUI (Swagger)
+		- Swashbuckle.AspNetCore.Annotations (Swagger) 
+		- AutoMapper
+		- AutoMapper.Extensions.Microsoft.DependencyInjection
+		- Microsoft.AspNetCore.Authentication.JwtBearer
+		- Microsoft.EntityFrameworkCore
+		- Microsoft.EntityFrameworkCore.Tools
+                - Microsoft.EntityFrameworkCore.Design
+		- Pomelo.EntityFrameworkCore.MySql ou Microsoft.EntityFrameworkCore.SqlServer
+
+(Para instalar pelo terminal: package manager console - pesquisar na barra de pesquisa do visual studio) (buscar o comando de download da lib no https://www.nuget.org/)
+
+Sql Server:
+	docker inspect sqlserver (para ver os dados do env do sql sever (senha e etc))
+        host: 127.0.0.1,1433
+	user: sa
+	senha: Qwe123qwe@
+	docker exec -it sqlserver /opt/mssql-tools/bin/sqlcmd -S localhost -U sa -P "Qwe123qwe@"
+
+Entrar no mysql Docker pelo terminal: docker exec -it mysql-server bash, depois mysql -u root -p
+
+Comandos migration:
+	package manager console:
+	- add-migration AddProductDataTableOnDB
+	- Update-Database
+	- Remover:
+		Update-Database NomeDaMigrationAnterior (a última que quer deixar)
+		Remove-Migration (remove a última)
+	Terminal:
+	- dotnet tool install --global dotnet-ef
+	- dotnet ef migrations add AddProductMigration1
+	- dotnet ef migrations remove AddProductMigration1
+	- dotnet ef database update
+
+
+
+
+
+GitHub: https://github.com/leandrocgsi/erudio-microservices-dotnet6
+
+	

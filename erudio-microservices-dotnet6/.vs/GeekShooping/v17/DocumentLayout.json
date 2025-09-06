@@ -1,0 +1,133 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\abima\\OneDrive\\Documentos\\Estudo\\curso-dotnet\\erudio-microservices-dotnet6\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{10D5A1E6-DACA-4646-9051-644C9804B9F3}|GeekShooping.ProductAPI\\GeekShooping.ProductAPI.csproj|c:\\users\\abima\\onedrive\\documentos\\estudo\\curso-dotnet\\erudio-microservices-dotnet6\\geekshooping.productapi\\migrations\\20250905000731_addproducttable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10D5A1E6-DACA-4646-9051-644C9804B9F3}|GeekShooping.ProductAPI\\GeekShooping.ProductAPI.csproj|solutionrelative:geekshooping.productapi\\migrations\\20250905000731_addproducttable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10D5A1E6-DACA-4646-9051-644C9804B9F3}|GeekShooping.ProductAPI\\GeekShooping.ProductAPI.csproj|c:\\users\\abima\\onedrive\\documentos\\estudo\\curso-dotnet\\erudio-microservices-dotnet6\\geekshooping.productapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10D5A1E6-DACA-4646-9051-644C9804B9F3}|GeekShooping.ProductAPI\\GeekShooping.ProductAPI.csproj|solutionrelative:geekshooping.productapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10D5A1E6-DACA-4646-9051-644C9804B9F3}|GeekShooping.ProductAPI\\GeekShooping.ProductAPI.csproj|c:\\users\\abima\\onedrive\\documentos\\estudo\\curso-dotnet\\erudio-microservices-dotnet6\\geekshooping.productapi\\data\\context\\databasecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10D5A1E6-DACA-4646-9051-644C9804B9F3}|GeekShooping.ProductAPI\\GeekShooping.ProductAPI.csproj|solutionrelative:geekshooping.productapi\\data\\context\\databasecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10D5A1E6-DACA-4646-9051-644C9804B9F3}|GeekShooping.ProductAPI\\GeekShooping.ProductAPI.csproj|c:\\users\\abima\\onedrive\\documentos\\estudo\\curso-dotnet\\erudio-microservices-dotnet6\\geekshooping.productapi\\data\\entities\\productentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10D5A1E6-DACA-4646-9051-644C9804B9F3}|GeekShooping.ProductAPI\\GeekShooping.ProductAPI.csproj|solutionrelative:geekshooping.productapi\\data\\entities\\productentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10D5A1E6-DACA-4646-9051-644C9804B9F3}|GeekShooping.ProductAPI\\GeekShooping.ProductAPI.csproj|c:\\users\\abima\\onedrive\\documentos\\estudo\\curso-dotnet\\erudio-microservices-dotnet6\\geekshooping.productapi\\data\\base\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10D5A1E6-DACA-4646-9051-644C9804B9F3}|GeekShooping.ProductAPI\\GeekShooping.ProductAPI.csproj|solutionrelative:geekshooping.productapi\\data\\base\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10D5A1E6-DACA-4646-9051-644C9804B9F3}|GeekShooping.ProductAPI\\GeekShooping.ProductAPI.csproj|c:\\users\\abima\\onedrive\\documentos\\estudo\\curso-dotnet\\erudio-microservices-dotnet6\\geekshooping.productapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{10D5A1E6-DACA-4646-9051-644C9804B9F3}|GeekShooping.ProductAPI\\GeekShooping.ProductAPI.csproj|solutionrelative:geekshooping.productapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10D5A1E6-DACA-4646-9051-644C9804B9F3}|GeekShooping.ProductAPI\\GeekShooping.ProductAPI.csproj|c:\\users\\abima\\onedrive\\documentos\\estudo\\curso-dotnet\\erudio-microservices-dotnet6\\geekshooping.productapi\\geekshooping.productapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{10D5A1E6-DACA-4646-9051-644C9804B9F3}|GeekShooping.ProductAPI\\GeekShooping.ProductAPI.csproj|solutionrelative:geekshooping.productapi\\geekshooping.productapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20250905000731_AddProductTable.cs",
+              "DocumentMoniker": "C:\\Users\\abima\\OneDrive\\Documentos\\Estudo\\curso-dotnet\\erudio-microservices-dotnet6\\GeekShooping.ProductAPI\\Migrations\\20250905000731_AddProductTable.cs",
+              "RelativeDocumentMoniker": "GeekShooping.ProductAPI\\Migrations\\20250905000731_AddProductTable.cs",
+              "ToolTip": "C:\\Users\\abima\\OneDrive\\Documentos\\Estudo\\curso-dotnet\\erudio-microservices-dotnet6\\GeekShooping.ProductAPI\\Migrations\\20250905000731_AddProductTable.cs",
+              "RelativeToolTip": "GeekShooping.ProductAPI\\Migrations\\20250905000731_AddProductTable.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T00:07:31.563Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductEntity.cs",
+              "DocumentMoniker": "C:\\Users\\abima\\OneDrive\\Documentos\\Estudo\\curso-dotnet\\erudio-microservices-dotnet6\\GeekShooping.ProductAPI\\Data\\Entities\\ProductEntity.cs",
+              "RelativeDocumentMoniker": "GeekShooping.ProductAPI\\Data\\Entities\\ProductEntity.cs",
+              "ToolTip": "C:\\Users\\abima\\OneDrive\\Documentos\\Estudo\\curso-dotnet\\erudio-microservices-dotnet6\\GeekShooping.ProductAPI\\Data\\Entities\\ProductEntity.cs",
+              "RelativeToolTip": "GeekShooping.ProductAPI\\Data\\Entities\\ProductEntity.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwB0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T23:56:56.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\abima\\OneDrive\\Documentos\\Estudo\\curso-dotnet\\erudio-microservices-dotnet6\\GeekShooping.ProductAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "GeekShooping.ProductAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\abima\\OneDrive\\Documentos\\Estudo\\curso-dotnet\\erudio-microservices-dotnet6\\GeekShooping.ProductAPI\\appsettings.json",
+              "RelativeToolTip": "GeekShooping.ProductAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-03T21:18:25.656Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DatabaseContext.cs",
+              "DocumentMoniker": "C:\\Users\\abima\\OneDrive\\Documentos\\Estudo\\curso-dotnet\\erudio-microservices-dotnet6\\GeekShooping.ProductAPI\\Data\\Context\\DatabaseContext.cs",
+              "RelativeDocumentMoniker": "GeekShooping.ProductAPI\\Data\\Context\\DatabaseContext.cs",
+              "ToolTip": "C:\\Users\\abima\\OneDrive\\Documentos\\Estudo\\curso-dotnet\\erudio-microservices-dotnet6\\GeekShooping.ProductAPI\\Data\\Context\\DatabaseContext.cs",
+              "RelativeToolTip": "GeekShooping.ProductAPI\\Data\\Context\\DatabaseContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T21:09:38.623Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\abima\\OneDrive\\Documentos\\Estudo\\curso-dotnet\\erudio-microservices-dotnet6\\GeekShooping.ProductAPI\\Data\\Base\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "GeekShooping.ProductAPI\\Data\\Base\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\abima\\OneDrive\\Documentos\\Estudo\\curso-dotnet\\erudio-microservices-dotnet6\\GeekShooping.ProductAPI\\Data\\Base\\BaseEntity.cs",
+              "RelativeToolTip": "GeekShooping.ProductAPI\\Data\\Base\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T21:08:16.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\abima\\OneDrive\\Documentos\\Estudo\\curso-dotnet\\erudio-microservices-dotnet6\\GeekShooping.ProductAPI\\Program.cs",
+              "RelativeDocumentMoniker": "GeekShooping.ProductAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\abima\\OneDrive\\Documentos\\Estudo\\curso-dotnet\\erudio-microservices-dotnet6\\GeekShooping.ProductAPI\\Program.cs",
+              "RelativeToolTip": "GeekShooping.ProductAPI\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAcAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T01:13:47.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GeekShooping.ProductAPI.http",
+              "DocumentMoniker": "C:\\Users\\abima\\OneDrive\\Documentos\\Estudo\\curso-dotnet\\erudio-microservices-dotnet6\\GeekShooping.ProductAPI\\GeekShooping.ProductAPI.http",
+              "RelativeDocumentMoniker": "GeekShooping.ProductAPI\\GeekShooping.ProductAPI.http",
+              "ToolTip": "C:\\Users\\abima\\OneDrive\\Documentos\\Estudo\\curso-dotnet\\erudio-microservices-dotnet6\\GeekShooping.ProductAPI\\GeekShooping.ProductAPI.http",
+              "RelativeToolTip": "GeekShooping.ProductAPI\\GeekShooping.ProductAPI.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-09-02T01:13:19.417Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
